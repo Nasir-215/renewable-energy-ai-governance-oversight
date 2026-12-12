@@ -191,3 +191,71 @@ The asset owner should approve the site-specific authority matrix and review it 
 Any unresolved authority gap must be marked **unknown**, assigned to a named owner and given a due date. A blank field is not evidence that authority exists.
 
 This document is a practical governance template. It does not create operational permissions, prescribe universal response times or severity thresholds, or supersede applicable law, grid instructions, engineering standards, safety requirements, cybersecurity procedures or site operating rules.
+## 12. Local response thresholds, service expectations and coverage
+
+The E1–E4 model is a common severity vocabulary, not a universal response-time standard. Each asset owner must approve a site-specific escalation schedule that defines, for each level and event type:
+
+- Initial acknowledgement expectation.
+- Required notification and escalation window.
+- Person or role responsible for initiating the response.
+- Primary and deputy contacts, including out-of-hours coverage.
+- Maximum period before escalation to the next authority if no acknowledgement is received.
+- Required decision record and evidence.
+- Conditions for restricting, pausing or continuing use of the affected AI workflow.
+
+The schedule must be available to the people expected to use it during normal operations, shift handovers and out-of-hours events. A generic statement such as "promptly" is not an adequate local operating instruction. Exact time limits must be set by the operator based on site hazards, operating model, legal duties and emergency arrangements; this framework does not prescribe universal minutes or hours.
+
+Where a required authority cannot be reached, the site must follow its approved command, deputy and emergency arrangements. The absence of an AI owner, vendor representative or executive must not delay the site's established response to an immediate threat.
+
+## 13. Escalation routing by consequence and uncertainty
+
+Severity assessment must consider credible consequence, exposure, reversibility, uncertainty and the affected decision pathway. Use the highest credible consequence where more than one category applies. Uncertainty is not a reason to downgrade.
+
+The local escalation matrix should explicitly route:
+
+| Trigger | Minimum specialist route to consider |
+|---|---|
+| Personnel safety or environmental exposure | Operational authority and designated safety authority; emergency arrangements where applicable |
+| Equipment integrity, operating envelope or protection concern | Operational and engineering authorities |
+| Grid instruction, dispatch, export or system-service concern | Operational authority and designated grid/commercial compliance role, with engineering input as required |
+| Suspected OT compromise or loss of trusted communications | OT cybersecurity authority, coordinated with operational and engineering authorities |
+| Data integrity or sensor calibration issue | Data/system owner and relevant engineering or operational specialist |
+| Model drift, validation failure or unexplained output | AI/workflow owner and decision accountable owner; operational specialist for affected use |
+| Agent/tool permission or unauthorised action | AI/service owner, cybersecurity authority and operational authority according to the affected systems |
+| Supplier model change, outage or security notice | Supplier manager, AI/service owner, OT cybersecurity and operational authority as relevant |
+| Market forecast or bidding error | Commercial decision owner and risk/compliance function, while preserving operational and grid boundaries |
+
+The site must identify which triggers require independent review, formal incident management or notification under applicable law, licence, grid code, contract or insurance conditions. Do not assume that the E1–E4 label alone determines external reporting duties.
+
+## 14. Decision log and escalation service record
+
+For each E1–E3 escalation, and for E4 cases where the operator's rules require it, retain a decision log with:
+
+- Case ID and linked Decision ID(s).
+- Detection and acknowledgement times, with time zone and source clock.
+- Observed facts, uncertainty and initial consequence assessment.
+- Severity, rationale, assessor and any subsequent reclassification.
+- Each notification, recipient role, time, acknowledgement and escalation if unanswered.
+- Decision to continue, restrict, pause or isolate the AI workflow, including authority and rationale.
+- Any separate physical operational decision, recorded only from authorised operational records.
+- Fallback selected, its approval and any limitations.
+- Technical, operational, engineering, safety and cyber assessments.
+- Return-to-service approvals, conditions, expiry and review.
+- Outstanding actions, owners, due dates and closure evidence.
+
+The record must distinguish a recommendation from a decision, and a workflow status from physical plant status. Do not place personal contact details, credentials, sensitive network diagrams or restricted OT information in a public register.
+
+## 15. Escalation assurance indicators
+
+The asset owner should monitor a small set of defined measures, with numerator, denominator, reporting period, data source and owner:
+
+- Percentage of in-scope AI decision pathways with current primary and deputy authority assignments.
+- Percentage of escalation roles with tested out-of-hours coverage.
+- Acknowledgement and escalation performance against locally approved service expectations.
+- Number and age of unresolved E1/E2 cases and overdue corrective actions.
+- Repeat escalations by Decision ID, system, site or supplier.
+- Number of cases where evidence, model version or decision authority could not be established.
+- Number of cases where the actual capability or autonomy differed from the approved inventory.
+- Number of cases where a fallback was unavailable, untested or not understood.
+
+Report exceptions and trends, not just averages. A high acknowledgement rate does not demonstrate that the response was technically correct or that the relevant authority acted effectively. Review indicators alongside case samples and assurance exercises.

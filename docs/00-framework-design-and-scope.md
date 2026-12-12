@@ -38,16 +38,17 @@ Use these consistently across all five documents. Do not reuse a Decision ID as 
 
 ## Reference approach
 
-The framework uses standards and public guidance as reference points, not as claims of certification or automatic compliance. Applicability depends on asset type, jurisdiction, grid connection, system architecture, contracts and operating model.
+The framework uses standards and public guidance as reference points, not as claims of certification or automatic compliance. Applicability depends on asset type, jurisdiction, grid connection, system architecture, contracts and operating model. Reference status was checked on 13 December 2026; this is a dated snapshot, not a substitute for checking the issuing body's current publication page before adoption.
 
 Initial foundations:
 
-- NIST AI Risk Management Framework (AI RMF), including Govern, Map, Measure and Manage.
+- NIST AI Risk Management Framework (AI RMF) 1.0 (2023), including Govern, Map, Measure and Manage. NIST published an initial public draft of the successor, the Super Intelligence Risk Management Framework (SI RMF) 2.0, on 9 December 2026. Treat that successor as a draft for consultation, not a final framework or an adopted requirement, unless and until NIST publishes a final version.
+- NIST's Trustworthy AI in Critical Infrastructure Profile, which remains in development. Treat concept notes and development material as emerging guidance, not completed normative requirements.
 - ISA/IEC 62443 series for industrial automation and control systems cybersecurity.
-- NIST SP 800-82 Rev. 3 for operational technology security.
+- NIST SP 800-82 Rev. 3 for operational technology security. Rev. 4 was in initial public draft status at the date of this review; do not cite the draft as a final publication.
 - Applicable national electricity laws, grid codes, renewable energy regulations, occupational health and safety rules, environmental obligations and critical infrastructure requirements.
 
-Before publication, every standards reference must be checked for its current edition, exact scope and applicability. No document should imply that a general AI governance framework overrides specialist engineering or safety requirements.
+Before adoption, every standards reference must be rechecked for its current edition, exact scope and applicability. The dated status above should be refreshed during each formal framework review. No document should imply that a general AI governance framework overrides specialist engineering or safety requirements.
 
 ## Development principles
 

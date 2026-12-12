@@ -58,26 +58,6 @@ Review the inventory at least quarterly as a proposed baseline, and sooner after
 
 A missing field must be marked **unknown**, assigned to a named owner and given a due date. Do not interpret a blank as evidence that no AI is present, no control exists or no risk applies.
 
-## The artifact: Renewable Energy AI Decision Inventory Register
-
-Use one row per decision type. Maintain stable Decision IDs across the escalation, oversight, accountability and incident documents.
-
-| Decision ID | Decision / site / asset | AI system, vendor and version | Autonomy level | Operational consequence / risk | Human authority / deputy | Engineering and safety boundary | Monitoring / evidence reference | Last / next review |
-|---|---|---|---|---|---|---|---|---|
-| REN-001 | Solar generation forecast |  |  |  |  |  |  |  |
-| REN-002 | Wind generation forecast |  |  |  |  |  |  |  |
-| REN-003 | Solar plant underperformance alert |  |  |  |  |  |  |  |
-| REN-004 | Wind turbine condition / maintenance recommendation |  |  |  |  |  |  |  |
-| REN-005 | Inverter or turbine operating recommendation |  |  |  |  |  |  |  |
-| REN-006 | Battery charge / discharge recommendation |  |  |  |  |  |  |  |
-| REN-007 | Grid export / constraint recommendation |  |  |  |  |  |  |  |
-| REN-008 | Maintenance prioritisation |  |  |  |  |  |  |  |
-| REN-009 | Safety or environmental alert |  |  |  |  |  |  |  |
-| REN-010 | OT cybersecurity alert prioritisation |  |  |  |  |  |  |  |
-
-**Decision ID** identifies the recurring decision type. A **Case ID** identifies a specific escalation or incident. An **evidence reference** points to source records such as telemetry, event logs, work orders, model outputs or configuration records.
-
-This inventory is the foundation for the four documents that follow. If an operator cannot identify the decision, the asset and the authority path, it cannot demonstrate that the AI-assisted activity is under operational control.
 ## 7. AI system classification and capability profile
 
 Classify the technology by what it does and what it can technically access, not by the supplier's product label. A system may fit more than one category.
@@ -194,3 +174,24 @@ Add these fields to the existing register or maintain them in a linked controlle
 | Assurance status | Approved, conditionally approved, restricted, suspended, or not assessed |
 
 A status of conditionally approved must include conditions, owner, due date, expiry/review date and consequences if the condition is not met. A missing assurance record is not evidence of successful validation.
+
+## The artifact: Renewable Energy AI Decision Inventory Register
+
+Use one row per decision type. Maintain stable Decision IDs across the escalation, oversight, accountability and incident documents.
+
+| Decision ID | Decision / site / asset | AI system, vendor and version | Autonomy level | Operational consequence / risk | Human authority / deputy | Engineering and safety boundary | Monitoring / evidence reference | Last / next review |
+|---|---|---|---|---|---|---|---|---|
+| REN-001 | Solar generation forecast |  |  |  |  |  |  |  |
+| REN-002 | Wind generation forecast |  |  |  |  |  |  |  |
+| REN-003 | Solar plant underperformance alert |  |  |  |  |  |  |  |
+| REN-004 | Wind turbine condition / maintenance recommendation |  |  |  |  |  |  |  |
+| REN-005 | Inverter or turbine operating recommendation |  |  |  |  |  |  |  |
+| REN-006 | Battery charge / discharge recommendation |  |  |  |  |  |  |  |
+| REN-007 | Grid export / constraint recommendation |  |  |  |  |  |  |  |
+| REN-008 | Maintenance prioritisation |  |  |  |  |  |  |  |
+| REN-009 | Safety or environmental alert |  |  |  |  |  |  |  |
+| REN-010 | OT cybersecurity alert prioritisation |  |  |  |  |  |  |  |
+
+**Decision ID** identifies the recurring decision type. A **Case ID** identifies a specific escalation or incident. An **evidence reference** points to source records such as telemetry, event logs, work orders, model outputs or configuration records.
+
+This inventory is the foundation for the four documents that follow. If an operator cannot identify the decision, the asset and the authority path, it cannot demonstrate that the AI-assisted activity is under operational control.

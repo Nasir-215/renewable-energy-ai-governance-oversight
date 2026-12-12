@@ -294,3 +294,94 @@ These sources provide context for governance, operational and cybersecurity resp
 - U.S. Department of Homeland Security, *Cybersecurity and Infrastructure Security Agency (CISA) resources for critical infrastructure*. Consult current sector guidance and applicable national competent authorities for local requirements. https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
 
 Operators should verify current editions, jurisdictional applicability and sector-specific requirements before adoption. This document is a practical governance resource, not a legal opinion, engineering design, safety case, certification or guarantee of regulatory compliance.
+## 12. Supplier assurance and AI component provenance
+
+Supplier due diligence must be proportionate to the system's consequence, autonomy, data access, operational integration and substitutability. The asset owner should obtain and retain sufficient information to govern the service throughout its lifecycle.
+
+Where available and proportionate, require a machine-readable or documented AI Bill of Materials (AI-BOM), model/component inventory or equivalent disclosure covering:
+
+- Model/provider identity, version or release identifier and material dependencies.
+- Third-party models, libraries, agents, retrieval components and hosted services.
+- Data sources and material data-processing dependencies.
+- Hosting, deployment and service locations, including relevant subcontractors.
+- Tools, APIs, integrations, permissions and write/execute capabilities.
+- Known limitations, security advisories, vulnerabilities and support status.
+- Change notification, version retirement and end-of-life arrangements.
+
+An AI-BOM is a transparency and traceability aid, not proof that a system is secure, safe, lawful or fit for purpose. If a supplier cannot provide a complete AI-BOM, record what is unavailable, the reason, compensating evidence, residual risk and the authority accepting the limitation. Do not imply that the asset owner can discharge its accountability by relying on a supplier certificate or assurance statement.
+
+## 13. Contractual and supplier control requirements
+
+For material AI services, procurement and contract owners should assess whether the agreement provides for:
+
+- Clear intended use, prohibited use, autonomy and operational boundaries.
+- Disclosure of material model, data, hosting, subcontractor and integration dependencies.
+- Prior notification and approval rights for material changes.
+- Access to validation evidence, performance information, logs and incident records proportionate to risk.
+- Defined vulnerability disclosure, security incident and service incident notification routes.
+- Cooperation with asset-owner investigations, regulatory requests and incident response.
+- Data ownership, permitted processing, retention, deletion, export and portability.
+- Restrictions on using operational, personal or commercially sensitive customer data to train or improve supplier models without explicit authorisation and lawful basis.
+- Identity, access, remote support, privileged access and subcontractor controls.
+- Service availability, support, recovery, backup and continuity commitments appropriate to the use case.
+- Audit or independent assurance rights, including remediation of material findings.
+- Exit assistance, transition, replacement, model retirement and secure deletion.
+- Liability, indemnity, insurance and jurisdictional terms reviewed by qualified legal and commercial advisers.
+
+The exact contractual terms depend on jurisdiction, bargaining position, service architecture and risk. This framework does not provide legal drafting or determine liability.
+
+## 14. AI change management and release authority
+
+Treat a material AI change as a controlled lifecycle event, not as an ordinary software update. The AI/service owner must ensure a change request exists before release, except where the operator's approved emergency-change procedure applies.
+
+The change record should include:
+
+1. Change description, reason, supplier and affected systems.
+2. Model, data, prompt, agent instruction, tool, permission, integration and hosting changes, as relevant.
+3. Affected Decision IDs, autonomy levels, sites, assets and operating processes.
+4. Impact on performance, uncertainty, safety, cybersecurity, data protection, human oversight and contractual obligations.
+5. Updated validation plan, baseline, acceptance criteria and test evidence.
+6. Required operational, engineering, safety, OT cybersecurity, data, commercial and accountable-owner reviews.
+7. Deployment window, communications, training and support arrangements.
+8. Rollback or reversion criteria, authority and tested recovery approach.
+9. Post-release monitoring period, thresholds, owner and review date.
+10. Final release decision, conditions, approvers and evidence references.
+
+Changes that affect model behaviour, intended use, autonomy, data sources, permissions, interfaces or operating envelope must trigger reassessment of the Decision Inventory and linked risk and oversight records. A supplier's statement that an update is backward-compatible is not a substitute for the asset owner's impact assessment.
+
+## 15. Independence, conflicts and risk acceptance
+
+For higher-consequence use cases, separate the roles of model/service delivery, technical validation, risk acceptance and operational release wherever reasonably practicable. Where a small organisation cannot fully separate roles, record the conflict, introduce an independent competent reviewer, define compensating controls and obtain approval from the appropriate delegated authority.
+
+Risk acceptance must identify the specific risk, affected Decision ID, residual risk, evidence, time limit, conditions, review date and accepting authority. Acceptance must not override non-delegable statutory, safety, engineering, grid or cybersecurity requirements. Temporary acceptance must expire or be reviewed; it must not become permanent through inaction.
+
+## 16. Management reporting and key indicators
+
+The asset owner should receive a periodic governance report covering at least:
+
+| Indicator | Definition requirement |
+|---|---|
+| Inventory coverage | In-scope AI decision pathways recorded / identified pathways, with method for estimating completeness |
+| Accountable ownership coverage | Decision IDs with current accountable owner and deputy / active Decision IDs |
+| Assurance completion | Active material use cases with current validation and risk evidence / active material use cases |
+| Change-control compliance | Material changes released with complete approval evidence / material changes released |
+| Supplier assurance coverage | Material suppliers with current due diligence and contractual controls / material suppliers |
+| Overdue actions | Open corrective, assurance and supplier actions past due date, by risk |
+| Oversight effectiveness | Measures from Document 03, including competence and review exceptions |
+| Incident and recovery performance | Severity, repeat cases, recovery time where meaningful, unresolved actions and lessons |
+| Boundary exceptions | Cases where deployed capability, access or autonomy differed from approval |
+
+Every metric must define its numerator, denominator, data source, reporting period, owner and escalation threshold. Report missing data and incomplete coverage explicitly. Do not present a percentage as evidence of control effectiveness without reviewing the underlying records.
+
+## 17. Accountability register additional fields
+
+Add or link the following controlled records:
+
+| Record | Minimum content |
+|---|---|
+| Supplier AI assurance profile | AI-BOM or equivalent, model provenance, subcontractors, hosting, limitations and assurance evidence |
+| Contract control schedule | Data rights, notification, audit, change, access, security, continuity and exit obligations |
+| AI change request | Impacted Decision IDs, change scope, risk review, test evidence, approvals and rollback |
+| Risk acceptance record | Residual risk, authority, conditions, expiry and review |
+| Independent review record | Reviewer competence, independence, scope, findings and resolution |
+| Management KPI dictionary | Metric definition, numerator, denominator, source, cadence, owner and threshold |

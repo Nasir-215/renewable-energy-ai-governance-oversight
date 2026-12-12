@@ -215,16 +215,6 @@ The accountable owner should review the Human Oversight Plan at a defined interv
 
 An oversight plan is not complete if it names a reviewer but omits competence, authority, workload, information or evidence. Mark missing information **unknown**, assign a named owner and due date, and define any necessary restriction pending resolution.
 
-## Reference foundations
-
-These sources provide governance and technical context; they do not certify this template or establish that a particular site is compliant.
-
-- National Institute of Standards and Technology (NIST), *Artificial Intelligence Risk Management Framework (AI RMF 1.0)* (2023). The framework's Govern, Map, Measure and Manage functions provide a risk-management structure for AI systems across their lifecycle. https://www.nist.gov/itl/ai-risk-management-framework
-- NIST, *Artificial Intelligence Risk Management Framework: Playbook*. Practical suggested actions supporting use of the AI RMF. https://airc.nist.gov/airmf-resources/playbook/
-- NIST, *Guide to Operational Technology (OT) Security*, SP 800-82 Rev. 3 (2023). Provides OT security guidance while recognising operational performance, reliability and safety requirements. https://csrc.nist.gov/pubs/sp/800/82/r3/final
-- International Society of Automation, *ISA/IEC 62443 Series of Standards*. A standards series addressing cybersecurity for industrial automation and control systems across relevant lifecycle roles. https://www.isa.org/standards/isa-62443-series-of-standards
-
-The operator should verify current editions, jurisdictional applicability and relevant sector requirements before adoption. This document is a practical governance resource, not a legal opinion, engineering design, safety case, certification or guarantee of regulatory compliance.
 ## 12. Competence and authorisation matrix
 
 A role title or completion of generic AI training is not sufficient evidence of competence. For each Decision ID, define the knowledge and authorisation needed to review the AI output and decide whether it can be used.
@@ -325,3 +315,14 @@ Add the following to the existing plan and assurance register:
 | Effectiveness measures | Definitions, owner, reporting period and thresholds |
 | Exercise evidence | Scenario, outcome, actions and retest |
 | Review triggers | Incident, override pattern, model change, staffing change or operating-context change |
+
+## Reference foundations
+
+These sources provide governance and technical context; they do not certify this template or establish that a particular site is compliant.
+
+- National Institute of Standards and Technology (NIST), *Artificial Intelligence Risk Management Framework (AI RMF 1.0)* (2023). The framework's Govern, Map, Measure and Manage functions provide a risk-management structure for AI systems across their lifecycle. https://www.nist.gov/itl/ai-risk-management-framework
+- NIST, *Artificial Intelligence Risk Management Framework: Playbook*. Practical suggested actions supporting use of the AI RMF. https://airc.nist.gov/airmf-resources/playbook/
+- NIST, *Guide to Operational Technology (OT) Security*, SP 800-82 Rev. 3 (2023). Provides OT security guidance while recognising operational performance, reliability and safety requirements. https://csrc.nist.gov/pubs/sp/800/82/r3/final
+- International Society of Automation, *ISA/IEC 62443 Series of Standards*. A standards series addressing cybersecurity for industrial automation and control systems across relevant lifecycle roles. https://www.isa.org/standards/isa-62443-series-of-standards
+
+The operator should verify current editions, jurisdictional applicability and relevant sector requirements before adoption. This document is a practical governance resource, not a legal opinion, engineering design, safety case, certification or guarantee of regulatory compliance.

@@ -264,9 +264,6 @@ These sources inform the governance approach. They do not establish that this te
 - National Institute of Standards and Technology (NIST) (2023) *Guide to Operational Technology (OT) Security*. NIST SP 800-82 Rev. 3. Available at: https://doi.org/10.6028/NIST.SP.800-82r3
 - International Society of Automation (ISA) (n.d.) *ISA/IEC 62443 Series of Standards: Industrial Automation and Control Systems Security*. Available at: https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards
 
-## Disclaimer
-
-This document is a practical AI governance and operational oversight resource. It is not a substitute for site-specific emergency response plans, engineering design, safety cases, OT cybersecurity procedures, statutory appointments, legal advice, certification, or regulatory compliance assessment. Organisations must adapt it to their assets, jurisdictions, contractual arrangements, operational risks and competent authorities. No template can authorise an action that the asset owner, site procedures, law, grid requirements, or engineering and safety governance do not permit.
 ## 13. AI-specific incident scenarios
 
 The incident lead should consider the following scenario families when classifying an event and deciding which specialists to involve. These are prompts for preparedness, not an exhaustive threat list or proof that any particular system is vulnerable.
@@ -401,3 +398,7 @@ At portfolio level, management should be able to review a consistent set of indi
 | Boundaries | Exceptions between approved and deployed capabilities, permissions or autonomy |
 
 Each metric must have a definition, denominator, reporting period, data source, owner and escalation threshold. Report data gaps and uncertainty. These indicators are management signals, not proof of compliance or control effectiveness on their own.
+
+## Disclaimer
+
+This document is a practical AI governance and operational oversight resource. It is not a substitute for site-specific emergency response plans, engineering design, safety cases, OT cybersecurity procedures, statutory appointments, legal advice, certification, or regulatory compliance assessment. Organisations must adapt it to their assets, jurisdictions, contractual arrangements, operational risks and competent authorities. No template can authorise an action that the asset owner, site procedures, law, grid requirements, or engineering and safety governance do not permit.

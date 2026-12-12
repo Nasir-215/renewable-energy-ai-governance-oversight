@@ -284,16 +284,6 @@ A missing owner, unclear delegation, expired approval or unresolved conflict is 
 
 This document is a practical governance template. It does not create statutory appointments, confer operational permissions, determine legal liability or replace applicable law, grid instructions, engineering standards, safety requirements, cybersecurity procedures or site operating rules.
 
-## Reference foundations
-
-These sources provide context for governance, operational and cybersecurity responsibilities. They do not certify this template or establish that a particular operator is compliant.
-
-- National Institute of Standards and Technology (NIST), *Artificial Intelligence Risk Management Framework (AI RMF 1.0)* (2023). Provides a voluntary framework organised around Govern, Map, Measure and Manage. https://www.nist.gov/itl/ai-risk-management-framework
-- NIST, *Guide to Operational Technology (OT) Security*, SP 800-82 Rev. 3 (2023). Provides OT security guidance while recognising performance, reliability and safety requirements. https://csrc.nist.gov/pubs/sp/800/82/r3/final
-- International Society of Automation, *ISA/IEC 62443 Series of Standards*. Addresses cybersecurity for industrial automation and control systems across relevant lifecycle roles. https://www.isa.org/standards/isa-62443-series-of-standards
-- U.S. Department of Homeland Security, *Cybersecurity and Infrastructure Security Agency (CISA) resources for critical infrastructure*. Consult current sector guidance and applicable national competent authorities for local requirements. https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
-
-Operators should verify current editions, jurisdictional applicability and sector-specific requirements before adoption. This document is a practical governance resource, not a legal opinion, engineering design, safety case, certification or guarantee of regulatory compliance.
 ## 12. Supplier assurance and AI component provenance
 
 Supplier due diligence must be proportionate to the system's consequence, autonomy, data access, operational integration and substitutability. The asset owner should obtain and retain sufficient information to govern the service throughout its lifecycle.
@@ -385,3 +375,14 @@ Add or link the following controlled records:
 | Risk acceptance record | Residual risk, authority, conditions, expiry and review |
 | Independent review record | Reviewer competence, independence, scope, findings and resolution |
 | Management KPI dictionary | Metric definition, numerator, denominator, source, cadence, owner and threshold |
+
+## Reference foundations
+
+These sources provide context for governance, operational and cybersecurity responsibilities. They do not certify this template or establish that a particular operator is compliant.
+
+- National Institute of Standards and Technology (NIST), *Artificial Intelligence Risk Management Framework (AI RMF 1.0)* (2023). Provides a voluntary framework organised around Govern, Map, Measure and Manage. https://www.nist.gov/itl/ai-risk-management-framework
+- NIST, *Guide to Operational Technology (OT) Security*, SP 800-82 Rev. 3 (2023). Provides OT security guidance while recognising performance, reliability and safety requirements. https://csrc.nist.gov/pubs/sp/800/82/r3/final
+- International Society of Automation, *ISA/IEC 62443 Series of Standards*. Addresses cybersecurity for industrial automation and control systems across relevant lifecycle roles. https://www.isa.org/standards/isa-62443-series-of-standards
+- U.S. Department of Homeland Security, *Cybersecurity and Infrastructure Security Agency (CISA) resources for critical infrastructure*. Consult current sector guidance and applicable national competent authorities for local requirements. https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience
+
+Operators should verify current editions, jurisdictional applicability and sector-specific requirements before adoption. This document is a practical governance resource, not a legal opinion, engineering design, safety case, certification or guarantee of regulatory compliance.

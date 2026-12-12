@@ -225,3 +225,103 @@ These sources provide governance and technical context; they do not certify this
 - International Society of Automation, *ISA/IEC 62443 Series of Standards*. A standards series addressing cybersecurity for industrial automation and control systems across relevant lifecycle roles. https://www.isa.org/standards/isa-62443-series-of-standards
 
 The operator should verify current editions, jurisdictional applicability and relevant sector requirements before adoption. This document is a practical governance resource, not a legal opinion, engineering design, safety case, certification or guarantee of regulatory compliance.
+## 12. Competence and authorisation matrix
+
+A role title or completion of generic AI training is not sufficient evidence of competence. For each Decision ID, define the knowledge and authorisation needed to review the AI output and decide whether it can be used.
+
+| Competence area | Evidence to define locally |
+|---|---|
+| Operational context | Knowledge of the asset, process, operating regime, constraints and applicable site procedures |
+| Technical domain | Relevant solar, wind, storage, grid, maintenance, safety or cybersecurity knowledge |
+| AI literacy | Understanding of intended use, limitations, uncertainty, common failure modes and appropriate reliance |
+| Data awareness | Ability to recognise stale, missing, implausible, misaligned or out-of-range inputs |
+| Challenge and intervention | Demonstrated ability to question, reject, override or escalate before the decision takes effect |
+| Authority | Current appointment, delegation, access rights and limits for the decision being reviewed |
+| Incident readiness | Knowledge of reporting, evidence capture, fallback and escalation arrangements |
+
+The Human Oversight Plan should identify the required competence, evidence source, authorising manager, refresher or reassessment interval, deputy arrangements and any restrictions. Competence should be assessed through role-specific scenarios or observed practice where consequence warrants it. Training attendance alone does not demonstrate practical competence.
+
+## 13. Oversight service expectations and capacity
+
+For each consequential AI-assisted decision, specify the maximum review window and response expectation based on the operational context. Define how the process behaves when the reviewer is unavailable, overloaded, fatigued, interrupted or unable to complete the review in time.
+
+The design must not assume that a human can intervene if the action occurs before the review is completed. Where no competent reviewer is available within the approved window, the workflow must follow a documented safe fallback or remain pending/restricted as defined by the asset owner's approved procedure.
+
+The organisation should assess:
+
+- Number and complexity of alerts per shift and per reviewer.
+- Concurrent alarms and competing operational duties.
+- Shift handover and continuity of case ownership.
+- Out-of-hours and low-staffing periods.
+- Fatigue, time pressure, alert habituation and interruption.
+- Language, accessibility and interface usability.
+- Whether the reviewer can obtain independent operational context before the decision deadline.
+
+Do not set a universal response time in this framework. The asset owner must approve time limits by decision type and site context, document the rationale and test that staffing and workflow design can meet them.
+
+## 14. Challenge, override and independent verification
+
+For each Decision ID, define the challenge route and record what happens when the human reviewer disagrees with the AI output. The reviewer must not be penalised for a justified challenge or escalation made in good faith.
+
+Define when independent verification is required. Examples include a second trusted data source, physical inspection, engineering calculation, established operational measurement, approved forecast comparator or specialist review. The verification method must be appropriate to the decision and must not introduce an unsafe delay.
+
+Monitor patterns rather than treating override rates as a simple performance score:
+
+- Frequent overrides may indicate model degradation, poor fit, weak data or changing operating conditions.
+- Very rare overrides may indicate strong performance, but may also indicate automation bias, lack of competence, poor interface design or insufficient challenge authority.
+- Repeated acceptance without review may indicate that the nominal human approval is not meaningful.
+- Repeated rejection should trigger review of model purpose, thresholds, user training and workflow design.
+
+Investigate these patterns with case samples and operator feedback. Do not set an arbitrary target to minimise or maximise overrides.
+
+## 15. Oversight effectiveness measures
+
+For each material use case, define measures with an owner, denominator, reporting period, evidence source and threshold for review. Potential indicators include:
+
+| Measure | What it tests |
+|---|---|
+| Decisions reviewed within approved window | Whether oversight is timely |
+| Decisions with complete reviewer and evidence records | Whether review is traceable |
+| Challenge and override rate by use case and operating regime | Whether challenge is occurring and where model fit may be weak |
+| Cases where reviewer lacked necessary information or authority | Whether oversight is meaningful |
+| Missed, delayed or unacknowledged alerts | Whether the process is operationally usable |
+| Repeat errors after a prior challenge | Whether corrective action is effective |
+| Competence and authorisation currency | Whether reviewers remain qualified for the role |
+| Shift periods without qualified cover | Whether oversight capacity is sustainable |
+| Independent verification exceptions | Whether required checks are consistently performed |
+
+No single metric proves effective oversight. Review quantitative indicators alongside sampled decisions, exercises, interviews and incident findings. A target of zero overrides is inappropriate because it may suppress legitimate challenge.
+
+## 16. Oversight exercise design and evidence
+
+Use approved tabletop, simulated, offline or otherwise authorised non-operational exercises to test whether reviewers can:
+
+- Identify an output outside the approved use or operating envelope.
+- Recognise stale, missing, implausible or conflicting data.
+- Interpret uncertainty and model limitations.
+- Challenge, reject or escalate an inappropriate recommendation.
+- Identify when the workflow must be restricted or paused under the approved process.
+- Find the correct operational, engineering, safety or OT cybersecurity authority.
+- Use the approved fallback and preserve the required evidence.
+- Manage shift handover and unresolved cases.
+
+Record scenario, objectives, participants by role, expected actions, observed actions, timing, gaps, corrective action owner and retest evidence. Exercises must not inject faults into live plant, alter live controls, disable safeguards or interrupt generation.
+
+## 17. Human Oversight Plan additional fields
+
+Add the following to the existing plan and assurance register:
+
+| Field | Required entry |
+|---|---|
+| Decision ID / system | Link to the approved inventory |
+| Required competence | Role-specific knowledge and demonstrated capability |
+| Authorisation evidence | Appointment, delegation, access and limits |
+| Review window | Approved local time expectation and rationale |
+| Cover arrangement | Primary, deputy, shift and out-of-hours coverage |
+| Independent verification | Trigger, method, source and verifier |
+| Challenge route | How to reject, override, pause or escalate |
+| No-review fallback | Approved behaviour if reviewer is unavailable or late |
+| Workload assessment | Alert load, competing duties, fatigue and shift assumptions |
+| Effectiveness measures | Definitions, owner, reporting period and thresholds |
+| Exercise evidence | Scenario, outcome, actions and retest |
+| Review triggers | Incident, override pattern, model change, staffing change or operating-context change |

@@ -337,19 +337,19 @@ A model's hash, signature or supplier attestation may support integrity assuranc
 
 This example is fictional and is included to demonstrate how the five documents connect. It is not a report of an actual event, a site procedure or an engineering diagnosis.
 
-**Scenario:** an AI-supported condition-monitoring service produces a maintenance-priority recommendation for a wind turbine. A competent reviewer notices that the recommendation conflicts with another trusted source and the available operating context. The cause is not initially known.
+**Scenario:** an AI-supported condition-monitoring service produces a maintenance-priority recommendation for a wind turbine. A competent reviewer notices that the recommendation conflicts with another trusted source and the available operating context. The cause is not initially known. For this walkthrough, use the illustrative Decision ID **REN-004** (wind turbine condition / maintenance recommendation) and illustrative incident Case ID **CASE-ILL-001**. These are demonstration identifiers only; an operator must use its own controlled ID convention and register.
 
 | Stage | Framework record | Expected governance evidence |
 |---|---|---|
-| Identify | Document 01: Decision Inventory | Decision ID, turbine/site, system and version, data sources, autonomy, owner, intended use and validation reference |
+| Identify | Document 01: Decision Inventory | **REN-004**; turbine/site, system and version, data sources, autonomy, owner, intended use and validation reference |
 | Assess | Document 01: risk and assurance profile | Consequence dimensions, uncertainty, operating limits, performance criteria and residual risk |
-| Challenge | Document 03: Human Oversight Plan | Reviewer competence, independent verification, challenge record and reason for disagreement |
-| Escalate | Document 02: escalation register | Severity rationale, notifications, authority route and decision on restricting or pausing reliance on the recommendation |
-| Assign | Document 04: accountability register | Decision accountable owner, operational and engineering authorities, AI/service owner and supplier responsibilities |
-| Record incident | Document 05: Incident Register | Case ID linked to the Decision ID, observed facts, time, impact, evidence references and unresolved hypotheses |
-| Investigate | Document 05: response and review records | Model/data version, relevant logs, sensor quality, supplier evidence, operating context and independent technical assessment |
-| Remediate | Documents 01, 04 and 05 | Approved change request if required, validation evidence, supplier action, updated risk and oversight records |
-| Resume or restrict | Documents 02, 03 and 05 | Separate approvals by the relevant authorities, conditions, fallback and enhanced monitoring |
+| Challenge | Document 03: Human Oversight Plan | **REN-004**; reviewer competence, independent verification, challenge record and reason for disagreement |
+| Escalate | Document 02: escalation register | **REN-004 / CASE-ILL-001**; severity rationale, notifications, authority route and decision on restricting or pausing reliance on the recommendation |
+| Assign | Document 04: accountability register | **REN-004**; decision accountable owner, operational and engineering authorities, AI/service owner and supplier responsibilities |
+| Record incident | Document 05: Incident Register | **CASE-ILL-001 linked to REN-004**; observed facts, time, impact, evidence references and unresolved hypotheses |
+| Investigate | Document 05: response and review records | **CASE-ILL-001 / REN-004**; model/data version, relevant logs, sensor quality, supplier evidence, operating context and independent technical assessment |
+| Remediate | Documents 01, 04 and 05 | **REN-004 / CASE-ILL-001**; approved change request if required, validation evidence, supplier action, updated risk and oversight records |
+| Resume or restrict | Documents 02, 03 and 05 | **REN-004 / CASE-ILL-001**; separate approvals by the relevant authorities, conditions, fallback and enhanced monitoring |
 | Learn | Documents 04 and 05 | Corrective actions, owners, due dates, repeat-incident review and updates to the inventory and controls |
 
 The example deliberately does not prescribe a physical turbine action. Any inspection, restriction, maintenance intervention or operational response must be determined by competent personnel under the asset owner's approved engineering, safety and operating procedures.

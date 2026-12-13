@@ -32,7 +32,7 @@ This framework does not authorise an AI system to control generation equipment, 
 
 ## About
 
-This work is developed by Nasir Rahman, an independent advisor on AI governance and human oversight. It draws on leadership experience across renewable energy, retail and digital operations in Pakistan, the GCC and the UK, including work associated with G Power Plant and Satron Power.
+This work is developed by Nasir Rehman, an independent advisor on AI governance and human oversight. It draws on leadership experience across renewable energy, retail and digital operations in Pakistan, the GCC and the UK, including work associated with G Power Plant and Satron Power.
 
 Writing at [nasirrehmanshaikh.com](https://nasirrehmanshaikh.com) and [n-consultancy.blogspot.com](https://n-consultancy.blogspot.com), and on X at [nasirrehman215](https://x.com/nasirrehman215).
 

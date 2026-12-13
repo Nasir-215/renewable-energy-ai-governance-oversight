@@ -149,16 +149,16 @@ Complete one row for each Decision ID or group of decisions where the same autho
 
 | Decision ID | Trigger / observable condition | Severity threshold | First recipient / response route | Workflow pause authority | Operational authority | Specialist authority (engineering / safety / OT cyber) | Fallback | Resumption approver(s) | Procedure / evidence reference |
 |---|---|---|---|---|---|---|---|---|---|
-| REN-001 | Solar forecast materially conflicts with trusted site observations |  |  |  |  |  |  |  |  |
-| REN-002 | Wind forecast anomaly or unexplained revision |  |  |  |  |  |  |  |  |
-| REN-003 | Underperformance alert appears inconsistent with plant data |  |  |  |  |  |  |  |  |
-| REN-004 | Turbine condition recommendation conflicts with inspection evidence |  |  |  |  |  |  |  |  |
-| REN-005 | Inverter or turbine recommendation conflicts with approved limits |  |  |  |  |  |  |  |  |
-| REN-006 | Battery recommendation conflicts with approved operating envelope |  |  |  |  |  |  |  |  |
-| REN-007 | Grid export or constraint recommendation conflicts with grid instruction |  |  |  |  |  |  |  |  |
-| REN-008 | Maintenance prioritisation omits a safety-critical finding |  |  |  |  |  |  |  |  |
-| REN-009 | Safety or environmental alert is missing, delayed or disputed |  |  |  |  |  |  |  |  |
-| REN-010 | OT alert indicates possible compromise of an AI-related pathway |  |  |  |  |  |  |  |  |
+| REN-001 | Solar forecast materially conflicts with trusted site observations | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Authorised site operator) | Unknown (owner: OT cybersecurity lead) | Unknown (owner: Authorised site operator) | Unknown (owner: Asset owner / delegated executive) | Unknown (owner: Decision accountable owner) |
+| REN-002 | Wind forecast anomaly or unexplained revision | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-003 | Underperformance alert appears inconsistent with plant data | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-004 | Turbine condition recommendation conflicts with inspection evidence | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-005 | Inverter or turbine recommendation conflicts with approved limits | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-006 | Battery recommendation conflicts with approved operating envelope | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-007 | Grid export or constraint recommendation conflicts with grid instruction | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-008 | Maintenance prioritisation omits a safety-critical finding | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-009 | Safety or environmental alert is missing, delayed or disputed | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-010 | OT alert indicates possible compromise of an AI-related pathway | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
 
 ### Case escalation record
 
@@ -166,21 +166,21 @@ Use a separate record for each actual event. Keep the Decision ID stable and ass
 
 | Field | Record |
 |---|---|
-| Case ID |  |
-| Decision ID / site / asset |  |
-| Date, time and reporter |  |
-| Concern and observable evidence |  |
-| Severity and rationale |  |
-| Immediate site procedure followed |  |
-| AI workflow paused / restricted? By whom, when and under what authority? |  |
-| Physical plant actions, if any, and authorised record reference |  |
-| Operational / engineering / safety / OT cyber notifications |  |
-| Fallback applied and limitations |  |
-| Evidence references preserved |  |
-| Findings, corrective actions, owner and due date |  |
-| Return-to-service tests and results |  |
-| Resumption approvals, scope and conditions |  |
-| Closure and next review |  |
+| Case ID | Unknown (owner: Decision accountable owner) |
+| Decision ID / site / asset | Unknown (owner: Decision accountable owner) |
+| Date, time and reporter | Unknown (owner: Decision accountable owner) |
+| Concern and observable evidence | Unknown (owner: Decision accountable owner) |
+| Severity and rationale | Unknown (owner: Decision accountable owner) |
+| Immediate site procedure followed | Unknown (owner: Decision accountable owner) |
+| AI workflow paused / restricted? By whom, when and under what authority? | Unknown (owner: Decision accountable owner) |
+| Physical plant actions, if any, and authorised record reference | Unknown (owner: Decision accountable owner) |
+| Operational / engineering / safety / OT cyber notifications | Unknown (owner: OT cybersecurity lead) |
+| Fallback applied and limitations | Unknown (owner: Authorised site operator) |
+| Evidence references preserved | Unknown (owner: Decision accountable owner) |
+| Findings, corrective actions, owner and due date | Unknown (owner: Asset owner / delegated executive) |
+| Return-to-service tests and results | Unknown (owner: AI / service owner) |
+| Resumption approvals, scope and conditions | Unknown (owner: Asset owner / delegated executive) |
+| Closure and next review | Unknown (owner: Decision accountable owner) |
 
 **Decision ID** identifies the recurring operational decision. **Case ID** identifies the specific escalation. **Evidence references** point to the underlying records. Keep these identifiers consistent with the Decision Inventory and subsequent oversight, accountability and incident documents.
 

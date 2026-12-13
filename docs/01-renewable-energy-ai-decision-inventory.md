@@ -181,16 +181,16 @@ Use one row per decision type. Maintain stable Decision IDs across the escalatio
 
 | Decision ID | Decision / site / asset | AI system, vendor and version | Autonomy level | Operational consequence / risk | Human authority / deputy | Engineering and safety boundary | Monitoring / evidence reference | Last / next review |
 |---|---|---|---|---|---|---|---|---|
-| REN-001 | Solar generation forecast |  |  |  |  |  |  |  |
-| REN-002 | Wind generation forecast |  |  |  |  |  |  |  |
-| REN-003 | Solar plant underperformance alert |  |  |  |  |  |  |  |
-| REN-004 | Wind turbine condition / maintenance recommendation |  |  |  |  |  |  |  |
-| REN-005 | Inverter or turbine operating recommendation |  |  |  |  |  |  |  |
-| REN-006 | Battery charge / discharge recommendation |  |  |  |  |  |  |  |
-| REN-007 | Grid export / constraint recommendation |  |  |  |  |  |  |  |
-| REN-008 | Maintenance prioritisation |  |  |  |  |  |  |  |
-| REN-009 | Safety or environmental alert |  |  |  |  |  |  |  |
-| REN-010 | OT cybersecurity alert prioritisation |  |  |  |  |  |  |  |
+| REN-001 | Solar generation forecast | Unknown (owner: AI / service owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Oversight lead / competent reviewer) | Unknown (owner: HSE / safety authority) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-002 | Wind generation forecast | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-003 | Solar plant underperformance alert | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-004 | Wind turbine condition / maintenance recommendation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-005 | Inverter or turbine operating recommendation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-006 | Battery charge / discharge recommendation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-007 | Grid export / constraint recommendation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-008 | Maintenance prioritisation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-009 | Safety or environmental alert | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-010 | OT cybersecurity alert prioritisation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
 
 **Decision ID** identifies the recurring decision type. A **Case ID** identifies a specific escalation or incident. An **evidence reference** points to source records such as telemetry, event logs, work orders, model outputs or configuration records.
 

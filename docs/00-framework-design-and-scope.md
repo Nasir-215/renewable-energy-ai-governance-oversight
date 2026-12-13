@@ -63,4 +63,4 @@ Before adoption, every standards reference must be rechecked for its current edi
 
 ## About the author
 
-Developed by Nasir Rahman, independent advisor on AI governance and human oversight, drawing on leadership experience across renewable energy, retail and digital operations in Pakistan, the GCC and the UK.
+Developed by Nasir Rehman, independent advisor on AI governance and human oversight, drawing on leadership experience across renewable energy, retail and digital operations in Pakistan, the GCC and the UK.

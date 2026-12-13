@@ -205,18 +205,18 @@ Track corrective actions to closure. Repeated incidents, near misses, unresolved
 
 | Check | Evidence / reference | Approver | Status |
 |---|---|---|---|
-| Cause and impact assessed |  |  | Open / Complete / N/A |
-| Data and integration integrity reviewed |  |  | Open / Complete / N/A |
-| Model/service version and configuration confirmed |  |  | Open / Complete / N/A |
-| Remediation validated in approved non-operational environment |  |  | Open / Complete / N/A |
-| Engineering review completed where required |  |  | Open / Complete / N/A |
-| Safety review completed where required |  |  | Open / Complete / N/A |
-| OT cybersecurity approval completed where required |  |  | Open / Complete / N/A |
-| Operational resumption approved by authorised role |  |  | Open / Complete / N/A |
-| Human oversight and fallback confirmed |  |  | Open / Complete / N/A |
-| Restrictions and enhanced monitoring assigned |  |  | Open / Complete / N/A |
-| Supplier actions and notifications resolved or tracked |  |  | Open / Complete / N/A |
-| Residual risk and accountable acceptance recorded |  |  | Open / Complete / N/A |
+| Cause and impact assessed | Unknown (owner: Decision accountable owner) | Unknown (owner: Asset owner / delegated executive) | Open / Complete / N/A |
+| Data and integration integrity reviewed | Unknown (owner: AI / service owner) | Unknown (owner: AI / service owner) | Open / Complete / N/A |
+| Model/service version and configuration confirmed | Unknown (owner: AI / service owner) | Unknown (owner: AI / service owner) | Open / Complete / N/A |
+| Remediation validated in approved non-operational environment | Unknown (owner: HSE / safety authority) | Unknown (owner: HSE / safety authority) | Open / Complete / N/A |
+| Engineering review completed where required | Unknown (owner: Engineering authority) | Unknown (owner: Engineering authority) | Open / Complete / N/A |
+| Safety review completed where required | Unknown (owner: HSE / safety authority) | Unknown (owner: HSE / safety authority) | Open / Complete / N/A |
+| OT cybersecurity approval completed where required | Unknown (owner: OT cybersecurity lead) | Unknown (owner: OT cybersecurity lead) | Open / Complete / N/A |
+| Operational resumption approved by authorised role | Unknown (owner: Asset owner / delegated executive) | Unknown (owner: Asset owner / delegated executive) | Open / Complete / N/A |
+| Human oversight and fallback confirmed | Unknown (owner: Oversight lead / competent reviewer) | Unknown (owner: Oversight lead / competent reviewer) | Open / Complete / N/A |
+| Restrictions and enhanced monitoring assigned | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Open / Complete / N/A |
+| Supplier actions and notifications resolved or tracked | Unknown (owner: AI / service owner) | Unknown (owner: AI / service owner) | Open / Complete / N/A |
+| Residual risk and accountable acceptance recorded | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Open / Complete / N/A |
 
 A status of N/A requires a short rationale. An open item that is a prerequisite for safe resumption must not be treated as complete by implication.
 

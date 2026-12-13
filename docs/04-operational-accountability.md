@@ -226,53 +226,53 @@ Complete one row for every Decision ID. Use controlled internal records for name
 
 | Decision ID | Decision / site / asset | Accountable owner (role / name in controlled register) | Operational authority / deputy | Engineering authority | Safety authority | OT cybersecurity authority | AI / service owner | Supplier / contract reference | Risk acceptance authority / delegation | Review date / evidence reference |
 |---|---|---|---|---|---|---|---|---|---|---|
-| REN-001 | Solar generation forecast |  |  |  |  |  |  |  |  |  |
-| REN-002 | Wind generation forecast |  |  |  |  |  |  |  |  |  |
-| REN-003 | Solar plant underperformance alert |  |  |  |  |  |  |  |  |  |
-| REN-004 | Wind turbine condition / maintenance recommendation |  |  |  |  |  |  |  |  |  |
-| REN-005 | Inverter or turbine operating recommendation |  |  |  |  |  |  |  |  |  |
-| REN-006 | Battery charge / discharge recommendation |  |  |  |  |  |  |  |  |  |
-| REN-007 | Grid export / constraint recommendation |  |  |  |  |  |  |  |  |  |
-| REN-008 | Maintenance prioritisation |  |  |  |  |  |  |  |  |  |
-| REN-009 | Safety or environmental alert |  |  |  |  |  |  |  |  |  |
-| REN-010 | OT cybersecurity alert prioritisation |  |  |  |  |  |  |  |  |  |
+| REN-001 | Solar generation forecast | Unknown (owner: Asset owner / delegated executive) | Unknown (owner: Authorised site operator) | Unknown (owner: Engineering authority) | Unknown (owner: HSE / safety authority) | Unknown (owner: OT cybersecurity lead) | Unknown (owner: AI / service owner) | Unknown (owner: AI / service owner) | Unknown (owner: Asset owner / delegated executive) | Unknown (owner: Decision accountable owner) |
+| REN-002 | Wind generation forecast | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-003 | Solar plant underperformance alert | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-004 | Wind turbine condition / maintenance recommendation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-005 | Inverter or turbine operating recommendation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-006 | Battery charge / discharge recommendation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-007 | Grid export / constraint recommendation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-008 | Maintenance prioritisation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-009 | Safety or environmental alert | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-010 | OT cybersecurity alert prioritisation | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
 
 ### Delegation and authority record
 
 | Field | Record |
 |---|---|
-| Decision ID / site / asset |  |
-| Accountable owner and scope |  |
-| Primary operational authority / deputy |  |
-| Engineering authority and approval scope |  |
-| Safety authority and approval scope |  |
-| OT cybersecurity authority and approval scope |  |
-| AI / service owner |  |
-| Workflow pause / restriction authority |  |
-| Risk acceptance authority and limit |  |
-| AI workflow resumption approval requirements |  |
-| Physical plant decision authority reference |  |
-| Governing procedure / delegation reference |  |
-| Effective date / review date |  |
-| Evidence reference |  |
+| Decision ID / site / asset | Unknown (owner: Decision accountable owner) |
+| Accountable owner and scope | Unknown (owner: Asset owner / delegated executive) |
+| Primary operational authority / deputy | Unknown (owner: Authorised site operator) |
+| Engineering authority and approval scope | Unknown (owner: Engineering authority) |
+| Safety authority and approval scope | Unknown (owner: HSE / safety authority) |
+| OT cybersecurity authority and approval scope | Unknown (owner: OT cybersecurity lead) |
+| AI / service owner | Unknown (owner: AI / service owner) |
+| Workflow pause / restriction authority | Unknown (owner: Decision accountable owner) |
+| Risk acceptance authority and limit | Unknown (owner: Asset owner / delegated executive) |
+| AI workflow resumption approval requirements | Unknown (owner: Asset owner / delegated executive) |
+| Physical plant decision authority reference | Unknown (owner: Decision accountable owner) |
+| Governing procedure / delegation reference | Unknown (owner: Asset owner / delegated executive) |
+| Effective date / review date | Unknown (owner: Decision accountable owner) |
+| Evidence reference | Unknown (owner: Decision accountable owner) |
 
 ### Supplier responsibility and assurance record
 
 | Field | Record |
 |---|---|
-| Decision ID / service / supplier |  |
-| Contract owner / contract reference |  |
-| Approved service purpose and boundary |  |
-| Model / service version and change notice route |  |
-| Data responsibilities and retention terms |  |
-| Hosting, access and subcontractor dependencies |  |
-| OT connectivity and security responsibilities |  |
-| Incident notification and cooperation obligations |  |
-| Validation / performance evidence supplied |  |
-| Audit / assurance rights and limitations |  |
-| Continuity, exit and data return arrangements |  |
-| Open contractual / assurance gaps, owner and due date |  |
-| Last review / evidence reference |  |
+| Decision ID / service / supplier | Unknown (owner: AI / service owner) |
+| Contract owner / contract reference | Unknown (owner: Asset owner / delegated executive) |
+| Approved service purpose and boundary | Unknown (owner: AI / service owner) |
+| Model / service version and change notice route | Unknown (owner: AI / service owner) |
+| Data responsibilities and retention terms | Unknown (owner: AI / service owner) |
+| Hosting, access and subcontractor dependencies | Unknown (owner: Decision accountable owner) |
+| OT connectivity and security responsibilities | Unknown (owner: OT cybersecurity lead) |
+| Incident notification and cooperation obligations | Unknown (owner: Decision accountable owner) |
+| Validation / performance evidence supplied | Unknown (owner: Decision accountable owner) |
+| Audit / assurance rights and limitations | Unknown (owner: Decision accountable owner) |
+| Continuity, exit and data return arrangements | Unknown (owner: AI / service owner) |
+| Open contractual / assurance gaps, owner and due date | Unknown (owner: Asset owner / delegated executive) |
+| Last review / evidence reference | Unknown (owner: Decision accountable owner) |
 
 **Decision ID** identifies the recurring operational decision. **Case ID** identifies a specific escalation or incident. **Evidence references** point to controlled records such as approvals, delegation instruments, risk assessments, contracts, technical assurance, oversight records, event logs and review minutes. Keep identifiers consistent across Documents 01, 02, 03 and 05.
 

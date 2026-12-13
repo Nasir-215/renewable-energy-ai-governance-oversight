@@ -159,16 +159,16 @@ Complete one entry for each Decision ID. If the same oversight arrangement is pr
 
 | Decision ID | AI purpose / autonomy | Oversight task and frequency | Primary reviewer / deputy | Required competence / authorisation | Information visible to reviewer | Challenge / intervention route | Independent check trigger | Monitoring measure / threshold | Evidence reference / review date |
 |---|---|---|---|---|---|---|---|---|---|
-| REN-001 | Solar generation forecast /  |  |  |  |  |  |  |  |  |
-| REN-002 | Wind generation forecast /  |  |  |  |  |  |  |  |  |
-| REN-003 | Solar plant underperformance alert /  |  |  |  |  |  |  |  |  |
-| REN-004 | Wind turbine condition / maintenance recommendation /  |  |  |  |  |  |  |  |  |
-| REN-005 | Inverter or turbine operating recommendation /  |  |  |  |  |  |  |  |  |
-| REN-006 | Battery charge / discharge recommendation /  |  |  |  |  |  |  |  |  |
-| REN-007 | Grid export / constraint recommendation /  |  |  |  |  |  |  |  |  |
-| REN-008 | Maintenance prioritisation /  |  |  |  |  |  |  |  |  |
-| REN-009 | Safety or environmental alert /  |  |  |  |  |  |  |  |  |
-| REN-010 | OT cybersecurity alert prioritisation /  |  |  |  |  |  |  |  |  |
+| REN-001 | Solar generation forecast / | Unknown (owner: Oversight lead / competent reviewer) | Unknown (owner: Oversight lead / competent reviewer) | Unknown (owner: Oversight lead / competent reviewer) | Unknown (owner: Oversight lead / competent reviewer) | Unknown (owner: Oversight lead / competent reviewer) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-002 | Wind generation forecast / | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-003 | Solar plant underperformance alert / | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-004 | Wind turbine condition / maintenance recommendation / | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-005 | Inverter or turbine operating recommendation / | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-006 | Battery charge / discharge recommendation / | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-007 | Grid export / constraint recommendation / | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-008 | Maintenance prioritisation / | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-009 | Safety or environmental alert / | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
+| REN-010 | OT cybersecurity alert prioritisation / | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) | Unknown (owner: Decision accountable owner) |
 
 ### Oversight event record
 
@@ -176,36 +176,36 @@ Use this record for a material challenge, rejection, override, missed alert, rev
 
 | Field | Record |
 |---|---|
-| Decision ID / Case ID (if applicable) |  |
-| Site / asset / process |  |
-| Date, time and shift |  |
-| AI system, model and configuration version |  |
-| Output and relevant input/data status |  |
-| Reviewer and authorisation status |  |
-| Review performed and evidence considered |  |
-| Decision: accepted / rejected / deferred / challenged / escalated |  |
-| Rationale and relevant operating context |  |
-| Intervention or escalation route used |  |
-| Outcome and any operational consequence |  |
-| Evidence references |  |
-| Follow-up action, owner and due date |  |
-| Review / closure approval |  |
+| Decision ID / Case ID (if applicable) | Unknown (owner: Decision accountable owner) |
+| Site / asset / process | Unknown (owner: Decision accountable owner) |
+| Date, time and shift | Unknown (owner: Authorised site operator) |
+| AI system, model and configuration version | Unknown (owner: AI / service owner) |
+| Output and relevant input/data status | Unknown (owner: AI / service owner) |
+| Reviewer and authorisation status | Unknown (owner: Oversight lead / competent reviewer) |
+| Review performed and evidence considered | Unknown (owner: Decision accountable owner) |
+| Decision: accepted / rejected / deferred / challenged / escalated | Unknown (owner: Oversight lead / competent reviewer) |
+| Rationale and relevant operating context | Unknown (owner: Decision accountable owner) |
+| Intervention or escalation route used | Unknown (owner: Oversight lead / competent reviewer) |
+| Outcome and any operational consequence | Unknown (owner: Decision accountable owner) |
+| Evidence references | Unknown (owner: Decision accountable owner) |
+| Follow-up action, owner and due date | Unknown (owner: Asset owner / delegated executive) |
+| Review / closure approval | Unknown (owner: Asset owner / delegated executive) |
 
 ### Oversight exercise record
 
 | Field | Record |
 |---|---|
-| Exercise ID / date |  |
-| Decision ID(s) tested |  |
-| Approved test environment and boundary |  |
-| Scenario and expected behaviour |  |
-| Participants and roles |  |
-| Observed decisions and interventions |  |
-| Escalation / fallback route followed |  |
-| Evidence retained |  |
-| Findings and risk significance |  |
-| Corrective action, owner and due date |  |
-| Retest requirement and closure evidence |  |
+| Exercise ID / date | Unknown (owner: Decision accountable owner) |
+| Decision ID(s) tested | Unknown (owner: Decision accountable owner) |
+| Approved test environment and boundary | Unknown (owner: HSE / safety authority) |
+| Scenario and expected behaviour | Unknown (owner: Decision accountable owner) |
+| Participants and roles | Unknown (owner: Decision accountable owner) |
+| Observed decisions and interventions | Unknown (owner: Oversight lead / competent reviewer) |
+| Escalation / fallback route followed | Unknown (owner: Authorised site operator) |
+| Evidence retained | Unknown (owner: Decision accountable owner) |
+| Findings and risk significance | Unknown (owner: Decision accountable owner) |
+| Corrective action, owner and due date | Unknown (owner: Asset owner / delegated executive) |
+| Retest requirement and closure evidence | Unknown (owner: Decision accountable owner) |
 
 **Decision ID** identifies the recurring decision type. **Case ID** identifies a specific escalation or incident. **Evidence references** point to source records such as AI outputs, telemetry, model/configuration versions, review logs, training/authorisation records, exercise results or work orders. Keep these identifiers consistent with Documents 01 and 02 and the incident process in Document 05.
 
